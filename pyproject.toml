@@ -1,0 +1,11 @@
+[project]
+name = "reedservice"
+version = "0.1.0"
+description = "社区乐器保养时段推荐"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

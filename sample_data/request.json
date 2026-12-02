@@ -1,0 +1,16 @@
+{
+  "query": "单簧管 管体 返保",
+  "at": 20000,
+  "actor": "operator",
+  "scope": "desk",
+  "limit": 5,
+  "facts": {
+    "report_at": 20000,
+    "certification": "reed",
+    "appointment_at": 20003,
+    "turnover_bias": -0.12,
+    "min_service_experience": 7.0,
+    "max_missing_fields": 2.0,
+    "expected_bore": 15.0
+  }
+}

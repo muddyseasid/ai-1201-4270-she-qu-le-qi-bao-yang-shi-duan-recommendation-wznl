@@ -1,0 +1,490 @@
+{
+  "seed": {
+    "command": "load-baseline",
+    "expected": 0,
+    "reason": "导入当前在用台账",
+    "operations": {
+      "instrument_terms": [
+        {
+          "ref": "desk-phrase",
+          "form": "单簧管",
+          "expansions": [
+            "簧片保养"
+          ],
+          "scope": "desk",
+          "priority": 4,
+          "starts": 19700
+        },
+        {
+          "ref": "regional-phrase",
+          "form": "返保",
+          "expansions": [
+            "reed-service"
+          ],
+          "scope": "global",
+          "starts": 19720
+        }
+      ],
+      "bench_slots": [
+        {
+          "ref": "replacement-a",
+          "label": "松石合作站簧片台",
+          "group": "north",
+          "field": "簧片保养 维修台。单簧管 管体 返保。",
+          "keywords": [
+            "簧片保养",
+            "维修台",
+            "reed-service"
+          ],
+          "location_code": "focus-a",
+          "starts": 19700,
+          "ends": 20240,
+          "quality": 0.86,
+          "turnover_report": {
+            "major": 1,
+            "unit": "minutes",
+            "time": 19992,
+            "value": 80
+          },
+          "certificates": [
+            "reed"
+          ],
+          "return_ratio": 0.51,
+          "booking_from": 19986,
+          "booking_until": 20054,
+          "bench_experience": 7.0,
+          "bookings_wait": 4.0,
+          "reachable_minutes": 16.0,
+          "legacy_missing": 2.0,
+          "station_clock_bias": 5.0,
+          "observed_repairs": 8.0,
+          "quality_band": 3.0,
+          "reed_certs": 2.0,
+          "valve_bore": 15.0,
+          "pad_power": 7.0,
+          "licensed_tenure": 12.0,
+          "return_queue": 3.0,
+          "closed_repairs": 6.0,
+          "measured_ratio": 35.0,
+          "turnaround_p75": 7.0,
+          "sterilizers": 1.0,
+          "unpack_time": 10.0,
+          "standby_minutes": 17.0,
+          "last_call_slack": 13.0
+        },
+        {
+          "ref": "replacement-b",
+          "label": "社区工坊管体维护台",
+          "group": "south",
+          "field": "维修台 reed-service。工作登记更新后生效。",
+          "keywords": [
+            "簧片保养",
+            "维修台"
+          ],
+          "location_code": "focus-b",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.76,
+          "turnover_report": {
+            "major": 2,
+            "unit": "hours",
+            "time": 19997,
+            "value": 1.8
+          },
+          "certificates": [
+            "reed"
+          ],
+          "return_ratio": 0.41,
+          "booking_from": 20003,
+          "booking_until": 20094,
+          "bench_experience": 8.0,
+          "bookings_wait": 3.0,
+          "reachable_minutes": 12.75,
+          "legacy_missing": 1.0,
+          "station_clock_bias": 3.75,
+          "observed_repairs": 10.0,
+          "quality_band": 2.0,
+          "reed_certs": 3.0,
+          "valve_bore": 13.0,
+          "pad_power": 5.75,
+          "licensed_tenure": 14.0,
+          "return_queue": 2.0,
+          "closed_repairs": 7.0,
+          "measured_ratio": 31.75,
+          "turnaround_p75": 5.5,
+          "sterilizers": 2.0,
+          "unpack_time": 8.0,
+          "standby_minutes": 20.25,
+          "last_call_slack": 15.5
+        },
+        {
+          "ref": "replacement-c",
+          "label": "旋阀限定机台",
+          "group": "north",
+          "field": "簧片保养 维修台。单簧管 管体 返保。",
+          "keywords": [
+            "簧片保养",
+            "维修台"
+          ],
+          "location_code": "focus-a",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.59,
+          "turnover_report": {
+            "major": 2,
+            "unit": "hours",
+            "time": 20001,
+            "value": 2.3
+          },
+          "certificates": [
+            "other"
+          ],
+          "return_ratio": 0.53,
+          "booking_from": 19980,
+          "booking_until": 20023,
+          "bench_experience": 6.0,
+          "bookings_wait": 5.0,
+          "reachable_minutes": 19.25,
+          "legacy_missing": 3.0,
+          "station_clock_bias": 6.25,
+          "observed_repairs": 6.0,
+          "quality_band": 4.0,
+          "reed_certs": 1.0,
+          "valve_bore": 17.0,
+          "pad_power": 8.25,
+          "licensed_tenure": 10.0,
+          "return_queue": 4.0,
+          "closed_repairs": 5.0,
+          "measured_ratio": 38.25,
+          "turnaround_p75": 8.5,
+          "sterilizers": 0.0,
+          "unpack_time": 12.0,
+          "standby_minutes": 13.75,
+          "last_call_slack": 10.5
+        },
+        {
+          "ref": "replacement-d",
+          "label": "晚间无周转档期",
+          "group": "south",
+          "field": "维修台 reed-service。工作登记更新后生效。",
+          "keywords": [
+            "簧片保养",
+            "维修台"
+          ],
+          "location_code": "focus-a",
+          "starts": 20080,
+          "ends": null,
+          "quality": 0.82,
+          "certificates": [
+            "reed"
+          ],
+          "return_ratio": 0.21,
+          "booking_from": 20090,
+          "booking_until": 20120,
+          "bench_experience": 12.0,
+          "bookings_wait": 6.0,
+          "reachable_minutes": 25.75,
+          "legacy_missing": 4.0,
+          "station_clock_bias": 8.75,
+          "observed_repairs": 12.0,
+          "quality_band": 7.0,
+          "reed_certs": 4.0,
+          "valve_bore": 31.0,
+          "pad_power": 10.75,
+          "licensed_tenure": 17.0,
+          "return_queue": 5.0,
+          "closed_repairs": 10.0,
+          "measured_ratio": 61.0,
+          "turnaround_p75": 11.5,
+          "sterilizers": 2.0,
+          "unpack_time": 16.0,
+          "standby_minutes": 26.75,
+          "last_call_slack": 20.5
+        }
+      ],
+      "booking_feature_map": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "canonical": "hours",
+          "legacy": "minutes",
+          "factor": 0.016666666666666666,
+          "max_age": 45,
+          "fallback": 4,
+          "maximum": 96
+        }
+      ],
+      "repair_skillband": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "offers": [
+            "reed",
+            "rotor"
+          ],
+          "requires": [
+            "reed"
+          ],
+          "unknown": false
+        }
+      ],
+      "bench_turnover": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "field": "return_ratio",
+          "neutral": 0.3,
+          "temperature": 0.2,
+          "ceiling": 0.82
+        }
+      ],
+      "capacity_calendar": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "start_field": "booking_from",
+          "end_field": "booking_until",
+          "span": 10,
+          "cutoff": 10
+        }
+      ],
+      "appointment_options": [
+        {
+          "ref": "desk-delivery",
+          "group_cap": 2,
+          "min_score": 0,
+          "starts": 19880
+        }
+      ]
+    }
+  },
+  "demand": {
+    "query": "单簧管 管体 返保",
+    "at": 20000,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "report_at": 20000,
+      "certification": "reed",
+      "appointment_at": 20003,
+      "turnover_bias": -0.12,
+      "min_service_experience": 7.0,
+      "max_missing_fields": 2.0,
+      "expected_bore": 15.0
+    }
+  },
+  "change": {
+    "command": "revise-operation",
+    "expected": 1,
+    "reason": "合作站字段变更，保持可预约时段并给出降级原因",
+    "operations": {
+      "instrument_terms": [
+        {
+          "ref": "desk-phrase",
+          "form": "单簧管",
+          "expansions": [
+            "维修台",
+            "reed-service"
+          ],
+          "scope": "desk",
+          "priority": 4,
+          "starts": 19700
+        }
+      ],
+      "bench_slots": [
+        {
+          "ref": "replacement-b",
+          "label": "社区工坊管体维护台",
+          "group": "south",
+          "field": "维修台 reed-service。工作登记更新后生效。",
+          "keywords": [
+            "簧片保养",
+            "维修台"
+          ],
+          "location_code": "focus-b",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.94,
+          "turnover_report": {
+            "major": 2,
+            "unit": "hours",
+            "time": 19997,
+            "value": 1.8
+          },
+          "certificates": [
+            "reed"
+          ],
+          "return_ratio": 0.41,
+          "booking_from": 20003,
+          "booking_until": 20094,
+          "bookings_wait": 3.0,
+          "reachable_minutes": 12.75,
+          "station_clock_bias": 3.75,
+          "observed_repairs": 10.0,
+          "quality_band": 2.0,
+          "valve_bore": 13.0,
+          "pad_power": 5.75,
+          "licensed_tenure": 14.0,
+          "return_queue": 2.0,
+          "closed_repairs": 7.0,
+          "measured_ratio": 31.75,
+          "turnaround_p75": 5.5,
+          "sterilizers": 2.0,
+          "unpack_time": 8.0,
+          "standby_minutes": 20.25,
+          "last_call_slack": 15.5,
+          "partner_bench_sheet": {
+            "work_order": "RDS-edition-b",
+            "signed_at": 19998,
+            "observations": {
+              "RDS:bench-experience": {
+                "unit": "decades",
+                "quantity": 0.8
+              },
+              "RDS:legacy-missing": {
+                "unit": "count",
+                "quantity": 1.0
+              },
+              "RDS:reed-certs": {
+                "unit": "count",
+                "quantity": 3.0
+              }
+            }
+          }
+        },
+        {
+          "ref": "broken-inbound",
+          "label": "验收夹页",
+          "group": "north",
+          "starts": 20005,
+          "ends": 19995
+        },
+        {
+          "ref": "foreign-measurement",
+          "label": "社区工坊管体维护台",
+          "group": "south",
+          "field": "维修台 reed-service。工作登记更新后生效。",
+          "keywords": [
+            "簧片保养",
+            "维修台"
+          ],
+          "location_code": "focus-b",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.94,
+          "turnover_report": {
+            "major": 2,
+            "unit": "hours",
+            "time": 19997,
+            "value": 1.8
+          },
+          "certificates": [
+            "reed"
+          ],
+          "return_ratio": 0.41,
+          "booking_from": 20003,
+          "booking_until": 20094,
+          "bookings_wait": 3.0,
+          "reachable_minutes": 12.75,
+          "station_clock_bias": 3.75,
+          "observed_repairs": 10.0,
+          "quality_band": 2.0,
+          "valve_bore": 13.0,
+          "pad_power": 5.75,
+          "licensed_tenure": 14.0,
+          "return_queue": 2.0,
+          "closed_repairs": 7.0,
+          "measured_ratio": 31.75,
+          "turnaround_p75": 5.5,
+          "sterilizers": 2.0,
+          "unpack_time": 8.0,
+          "standby_minutes": 20.25,
+          "last_call_slack": 15.5,
+          "partner_bench_sheet": {
+            "work_order": "RDS-edition-b",
+            "signed_at": 19998,
+            "observations": {
+              "RDS:bench-experience": {
+                "unit": "unknown-scale-RDS",
+                "quantity": 1
+              },
+              "RDS:legacy-missing": {
+                "unit": "count",
+                "quantity": 1.0
+              },
+              "RDS:reed-certs": {
+                "unit": "count",
+                "quantity": 3.0
+              }
+            }
+          }
+        }
+      ],
+      "appointment_options": [
+        {
+          "ref": "desk-delivery",
+          "group_cap": 1,
+          "min_score": 0,
+          "starts": 19880
+        }
+      ],
+      "booking_feature_map": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "canonical": "hours",
+          "legacy": "minutes",
+          "factor": 0.016666666666666666,
+          "max_age": 2,
+          "fallback": 4,
+          "maximum": 96
+        }
+      ]
+    },
+    "withdrawals": {}
+  },
+  "degraded": {
+    "query": "单簧管 管体 返保",
+    "at": 20001,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "report_at": 20000,
+      "certification": "reed",
+      "appointment_at": 20003,
+      "turnover_bias": -0.12,
+      "min_service_experience": 7.0,
+      "max_missing_fields": 2.0,
+      "expected_bore": 15.0
+    }
+  },
+  "restore": {
+    "command": "restore-prior",
+    "expected": 2,
+    "reason": "恢复上次经核验的发布",
+    "restore": 1
+  },
+  "recheck": {
+    "query": "单簧管 管体 返保",
+    "at": 20005,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "report_at": 20000,
+      "certification": "reed",
+      "appointment_at": 20003,
+      "turnover_bias": -0.12,
+      "min_service_experience": 7.0,
+      "max_missing_fields": 2.0,
+      "expected_bore": 15.0
+    }
+  }
+}
