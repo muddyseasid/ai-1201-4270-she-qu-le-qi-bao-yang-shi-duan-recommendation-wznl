@@ -5,6 +5,7 @@
 ## 业务请求
 
 - `POST /api/book-bench` 接受 `query`、`scope`、`limit`、`facts` 及可选 `thread`。`query` 最长 480 个字符，结果量上限 20。样本业务字段为 `report_at`, `certification`, `appointment_at`, `turnover_bias`, `min_service_experience`, `max_missing_fields`, `expected_bore`。
+- `thread` 表示工单。同一接待身份、同一工单、同一业务域内的追问，若只给时间或维修项目，沿用该工单前一次说清的乐器并按当前档期重算；明确换了乐器时以新乐器为准，即使本次没有档期，后续追问仍按新乐器检索。线索按接待身份与工单隔离，且只使用不晚于本次查询时刻的记录。
 - `POST /api/releases` 接受 `command`、`expected`、`reason`、按模块传递的 `operations`、`withdrawals` 或独立 `restore`。每项变更全量替换同键记录，`{"ref":"物料标识","delete":true}` 删除原记录。相同命令重试返回原回执；以同一标识提交不同内容返回 409。
 - `GET /api/status` 返回已提交的版本号、当前模块摘要和最近 15 次发布。每条查询也记录版本、请求者和结果数量。有效期及窗口为 `[starts, ends)`，时间字段按 UTC 秒处理，样本用独立重放时钟。
 - 结果信用度与候选筛选属于业务规则。主要文本通道以标题、别名和原文的命中权重结合当前可见集合的逆文档频率打分；另一条按业务字段独立召回。秩融合对每路第 r 位累加 `权重 / (常数 + r)`，同分按记录号。窗口、权限、禁用和版本条件仍能淘汰命中项。

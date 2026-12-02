@@ -26,3 +26,5 @@
 | TRAP-44 | 未知主版本回落并输出来源，不用未映射的高置信字段。 | `src/reedservice/booking_feature_map/decisions.py` | `tests/test_booking_feature_map.py::TestBusinessRules::test_unmapped_reading_has_fallback` |
 | TRAP-31 | 极端 logit 转换为有限的概率。 | `src/reedservice/bench_turnover/decisions.py` | `tests/test_bench_turnover.py::TestBusinessRules::test_extreme_logit` |
 | TRAP-23 | 档期结束端点不能排入新任务。 | `src/reedservice/capacity_calendar/decisions.py` | `tests/test_capacity_calendar.py::TestBusinessRules::test_exclusive_end` |
+| TRAP-55 | 追问只给时间或维修项目时沿用同工单前一次的乐器；明确换琴后即使本次无档期也记住新乐器。 | `src/reedservice/instrument_terms/rewrite.py` | `tests/test_instrument_terms.py::TestBusinessRules::test_time_only_follow_up_keeps_previous_instrument` `tests/test_instrument_terms.py::TestBusinessRules::test_switched_instrument_survives_an_empty_turn` |
+| TRAP-56 | 线索按接待身份、工单和业务域隔离，且不早于本次查询时刻的线索不参与。 | `src/reedservice/journal.py` | `tests/test_instrument_terms.py::TestBusinessRules::test_stored_clue_is_isolated_by_reception_and_work_order` |
